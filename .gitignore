@@ -1,0 +1,24 @@
+# Entorno virtual Python
+.venv/
+venv/
+env/
+
+# Bytecode Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit secrets locales
+.streamlit/secrets.toml
+
+# Archivos temporales de editores
+*.swp
+*.swo
+.idea/
+.vscode/
